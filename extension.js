@@ -264,7 +264,8 @@ class RunIndicator extends PanelMenu.Button {
             GLib.source_remove(id);
         this._timeouts.clear();
 
-        this._menuManager?.destroy();
+        if (this._menuManager && this._popup)
+            this._menuManager.removeMenu(this._popup);
         this._popup?.destroy();
         this._menuManager = this._popup = null;
         super.destroy();
