@@ -1,0 +1,16 @@
+{
+  "uuid": "run@eexpss.gmail.com",
+  "name": "Run",
+  "description": "One panel icon that runs a single command you configure. Left click runs it; right click opens one row — a single text field whose left icon (click to pick a .svg/.png through the desktop file chooser) and right icon (pencil, toggles the text between read-only and editable) are separately clickable. The command is started with /bin/sh -c from your home directory; a crisp sound means exit status 0, two dull ones mean failure. No command ships with the extension and nothing runs until you set one — the extension never reads the clipboard and registers no keyboard shortcut.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 1,
+  "url": "https://github.com/eexpress/gs-run"
+}
